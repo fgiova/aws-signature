@@ -1,6 +1,6 @@
 import { test } from "tap";
-import { SHA256_HEADER, UNSIGNED_PAYLOAD } from "../src/aws/constants";
-import { getPayloadHash } from "../src/aws/getPayloadHash";
+import { SHA256_HEADER, UNSIGNED_PAYLOAD } from "../src/aws/constants.ts";
+import { getPayloadHash } from "../src/aws/getPayloadHash.ts";
 
 test("getPayloadHash", async (t) => {
 	t.beforeEach(async (t) => {

@@ -1,6 +1,6 @@
 import { test } from "tap";
-import { ALWAYS_UNSIGNABLE_HEADERS } from "../src/aws/constants";
-import { getCanonicalHeaders } from "../src/aws/getCanonicalHeaders";
+import { ALWAYS_UNSIGNABLE_HEADERS } from "../src/aws/constants.ts";
+import { getCanonicalHeaders } from "../src/aws/getCanonicalHeaders.ts";
 
 test("getCanonicalHeaders", async (t) => {
 	t.beforeEach(async (t) => {

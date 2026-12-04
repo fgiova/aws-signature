@@ -25,10 +25,12 @@
 		"lint": "biome ci ./src ./test",
 		"fix": "biome check --write ./src ./test",
 		"benchmark": "npm run build && node --max-old-space-size=4096 benchmark/index.js",
-		"test": "TS_NODE_PROJECT=tsconfig.test.json tap",
-		"test:esm": "npm run build && npm run test test-esm/",
-		"test:debug": "TS_NODE_PROJECT=tsconfig.test.json tap -T -O",
-		"test:coverage": "TS_NODE_PROJECT=tsconfig.test.json tap --coverage-report=lcovonly --coverage-report=text"
+		"test": "tap",
+		"test:esm": "npm run build && npm run test -- --disable-coverage test-esm/",
+		"test:debug": "tap -T -O",
+		"test:coverage": "tap --coverage-report=lcovonly --coverage-report=text",
+		"prepare": "tap build",
+		"typecheck": "tsc --noEmit -p tsconfig.test.json"
 	},
 	"repository": {
 		"type": "git",
@@ -49,7 +51,17 @@
 		"node": "^22.14.0 || >= 24.10.0"
 	},
 	"tap": {
-		"show-full-coverage": true
+		"show-full-coverage": true,
+		"files": [
+			"test/**/*.ts"
+		],
+		"plugin": [
+			"!@tapjs/typescript"
+		],
+		"node-arg": [
+			"--disable-warning=MODULE_TYPELESS_PACKAGE_JSON",
+			"--import=./test/helpers/dirname-hook.mjs"
+		]
 	},
 	"publishConfig": {
 		"access": "public"
@@ -63,7 +75,7 @@
 	"devDependencies": {
 		"@aws-crypto/sha256-js": "^5.2.0",
 		"@biomejs/biome": "2.2.2",
-		"@fgiova/cjs-esm-ts-builder": "^1.2.0",
+		"@fgiova/cjs-esm-ts-builder": "^2.0.0",
 		"@semantic-release/changelog": "^6.0.3",
 		"@semantic-release/git": "^10.0.1",
 		"@semantic-release/npm": "^13.1.4",
@@ -75,8 +87,7 @@
 		"conventional-changelog-conventionalcommits": "^9.1.0",
 		"microtime": "^3.1.1",
 		"semantic-release": "^25.0.3",
-		"tap": "^21.7.2",
-		"ts-node": "^10.9.2",
-		"typescript": "^5.8.2"
+		"tap": "^21.8.1",
+		"typescript": "^7.0.2"
 	}
 }
