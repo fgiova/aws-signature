@@ -75,7 +75,7 @@
 	"devDependencies": {
 		"@aws-crypto/sha256-js": "^5.2.0",
 		"@biomejs/biome": "2.2.2",
-		"@fgiova/cjs-esm-ts-builder": "^2.0.0",
+		"@fgiova/cjs-esm-ts-builder": "^2.0.1",
 		"@semantic-release/changelog": "^6.0.3",
 		"@semantic-release/git": "^10.0.1",
 		"@semantic-release/npm": "^13.1.4",
