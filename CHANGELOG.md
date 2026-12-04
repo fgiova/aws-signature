@@ -1,3 +1,10 @@
+## [5.0.2](https://github.com/fgiova/aws-signature/compare/5.0.1...5.0.2) (2026-12-04)
+
+
+### Bug Fixes
+
+* emit .js specifiers in CJS declarations ([04a0560](https://github.com/fgiova/aws-signature/commit/04a05605969551f5835b81dc4e725cbb01fe9fb2))
+
 ## [5.0.1](https://github.com/fgiova/aws-signature/compare/5.0.0...5.0.1) (2026-12-04)
 
 
