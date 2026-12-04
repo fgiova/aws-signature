@@ -1,5 +1,5 @@
 import { test } from "tap";
-import { getCanonicalQuery } from "../src/aws/getCanonicalQuery";
+import { getCanonicalQuery } from "../src/aws/getCanonicalQuery.ts";
 
 test("getCanonicalQuery", async (t) => {
 	t.beforeEach(async (t) => {

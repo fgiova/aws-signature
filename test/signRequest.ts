@@ -5,7 +5,7 @@ const credentials = {
 	secretAccessKey: "bar",
 };
 
-import { generateKey, signRequest } from "../src/sign_worker";
+import { generateKey, signRequest } from "../src/sign_worker.ts";
 
 test("Sign Request", async (t) => {
 	t.beforeEach(async (t) => {

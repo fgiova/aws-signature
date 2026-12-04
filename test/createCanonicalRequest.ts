@@ -1,6 +1,6 @@
 import { test } from "tap";
-import { createCanonicalRequest } from "../src/aws/createCanonicalRequest";
-import { getCanonicalHeaders } from "../src/aws/getCanonicalHeaders";
+import { createCanonicalRequest } from "../src/aws/createCanonicalRequest.ts";
+import { getCanonicalHeaders } from "../src/aws/getCanonicalHeaders.ts";
 
 test("createCanonicalRequest", async (t) => {
 	t.beforeEach(async (t) => {
