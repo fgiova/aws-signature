@@ -1,3 +1,10 @@
+## [5.0.1](https://github.com/fgiova/aws-signature/compare/5.0.0...5.0.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* migrate to TypeScript 7 and fix ESM type declarations ([2f0dd7b](https://github.com/fgiova/aws-signature/commit/2f0dd7be0b1d8c812654306d5ab89bcfc950603f))
+
 # [5.0.0](https://github.com/fgiova/aws-signature/compare/4.2.0...5.0.0) (2026-05-08)
 
 
